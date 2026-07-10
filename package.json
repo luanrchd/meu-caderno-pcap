@@ -1,0 +1,17 @@
+{
+  "name": "pcap-cesgranrio-site",
+  "version": "1.0.0",
+  "description": "Site de estudo (edital + gerador de questões) para o concurso PCAP no estilo CESGRANRIO.",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

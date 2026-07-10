@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PCAP — Auto-Tutor do Edital</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topo">
+    <h1>PCAP — Oficial Investigador · Auto-Tutor do Edital</h1>
+    <p class="subtitulo">Marque cada subtópico como estudado e receba um resumo com os mnemônicos essenciais.</p>
+  </header>
+
+  <main class="layout">
+    <section class="coluna-edital">
+      <h2>Edital verticalizado</h2>
+      <div id="edital"></div>
+    </section>
+
+    <section class="coluna-resumo">
+      <h2>Resumo do estudo</h2>
+      <div id="painel-resumo">
+        <p class="dica">Marque um subtópico como estudado (checkbox) para ver o resumo e os mnemônicos, ou clique no nome para revisar a qualquer momento.</p>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="dist/main.js"></script>
+</body>
+</html>

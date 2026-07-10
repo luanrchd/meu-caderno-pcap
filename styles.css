@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f5f4;
+  color: #1c1c1c;
+}
+
+.topo {
+  padding: 1.25rem 1.5rem;
+  background: #14213d;
+  color: #fff;
+}
+
+.topo h1 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.3rem;
+}
+
+.subtitulo {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 0.9rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 380px) 1fr;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  align-items: start;
+}
+
+@media (max-width: 800px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.coluna-edital, .coluna-resumo {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+.coluna-edital h2, .coluna-resumo h2 {
+  margin-top: 0;
+  font-size: 1.05rem;
+}
+
+.edital-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.materia {
+  border-bottom: 1px solid #eee;
+}
+
+.materia-cabecalho {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 0.55rem 0.25rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #14213d;
+}
+
+.materia-cabecalho:hover {
+  background: #f0f4f8;
+}
+
+.seta {
+  display: inline-block;
+  width: 1em;
+}
+
+.topico-lista {
+  list-style: none;
+  margin: 0 0 0.5rem 0;
+  padding: 0 0 0 1.5rem;
+}
+
+.topico {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0;
+}
+
+.topico-nome {
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 0.15rem 0.3rem;
+  cursor: pointer;
+  color: #333;
+  font-size: 0.88rem;
+  border-radius: 3px;
+}
+
+.topico-nome:hover {
+  background: #e8f0fe;
+  color: #14213d;
+}
+
+.dica {
+  color: #666;
+  font-style: italic;
+}
+
+.resumo header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.tag {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #14213d;
+  background: #e8f0fe;
+  padding: 0.15rem 0.5rem;
+  border-radius: 3px;
+}
+
+.selo {
+  font-size: 0.75rem;
+  color: #2e7d32;
+  background: #e8f5e9;
+  padding: 0.15rem 0.5rem;
+  border-radius: 3px;
+}
+
+.parabens {
+  font-weight: 600;
+  color: #14213d;
+  font-size: 1.05rem;
+  margin: 0.75rem 0 0.5rem 0;
+}
+
+.sinopse {
+  line-height: 1.6;
+  margin: 0;
+  color: #333;
+}
